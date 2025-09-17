@@ -1,0 +1,13 @@
+## packages i need to install for backend
+
+    npm i bcryptjs body-parser concurrently cookie-parser dotenv express jsonwebtoken mongoose multer nodemon
+
+### creating folders
+
+    config
+    controllers
+    routes
+    middlewares
+    models
+    utils
+    index.js
